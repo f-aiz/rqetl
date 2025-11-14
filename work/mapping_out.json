@@ -1,0 +1,37 @@
+{
+  "mappings": [
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"col_1","target_col":"col_1","confidence":0.9,"transformation":"strip","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Entry Date","target_col":"entry_date","confidence":0.95,"transformation":"cast:date","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Customer Name","target_col":"customer_name","confidence":0.95,"transformation":"strip|normalize:trim","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Invoice Date","target_col":"invoice_date","confidence":0.95,"transformation":"cast:date","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"REMARKS","target_col":"remarks","confidence":0.9,"transformation":"strip","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Invoice Number","target_col":"invoice_number","confidence":0.95,"transformation":"strip","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Invoice Amount","target_col":"invoice_amount","confidence":0.95,"transformation":"cast:float","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Credit Terms","target_col":"credit_terms","confidence":0.7,"transformation":"strip","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Due Date","target_col":"due_date","confidence":0.95,"transformation":"cast:date","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Late Payment Fee","target_col":"late_payment_fee","confidence":0.8,"transformation":"cast:float","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Balance Due","target_col":"balance_due","confidence":0.95,"transformation":"cast:float","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Days Overdue","target_col":"days_overdue","confidence":0.85,"transformation":"cast:float","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Comment","target_col":"comment","confidence":0.8,"transformation":"strip","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Payment 1 Date","target_col":"payment_1_date","confidence":0.95,"transformation":"cast:date","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Payment 1 method","target_col":"payment_1_method","confidence":0.9,"transformation":"strip","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Payment 1 Amount","target_col":"payment_1_amount","confidence":0.95,"transformation":"cast:float","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Payment 2 Date","target_col":"payment_2_date","confidence":0.9,"transformation":"cast:date","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Payment 2 method","target_col":"payment_2_method","confidence":0.9,"transformation":"strip","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Payment 2 Amount","target_col":"payment_2_amount","confidence":0.95,"transformation":"cast:float","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Payment 3 Date","target_col":"payment_3_date","confidence":0.6,"transformation":"cast:date","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Payment 3 method","target_col":"payment_3_method","confidence":0.6,"transformation":"strip","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Payment 3 Amount","target_col":"payment_3_amount","confidence":0.6,"transformation":"cast:float","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Payment 4 Date","target_col":"payment_4_date","confidence":0.6,"transformation":"cast:date","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Payment 4 method","target_col":"payment_4_method","confidence":0.6,"transformation":"strip","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Payment 4 Amount","target_col":"payment_4_amount","confidence":0.6,"transformation":"cast:float","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Payment 5 Date","target_col":"payment_5_date","confidence":0.6,"transformation":"cast:date","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Payment 5 method","target_col":"payment_5_method","confidence":0.6,"transformation":"strip","notes":""},
+    {"source_file":"105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx","sheet":"AR","source_col":"Payment 5 Amount","target_col":"payment_5_amount","confidence":0.6,"transformation":"cast:float","notes":""}
+  ],
+  "metadata": {
+    "generated_by": "fake-mapper",
+    "generated_at": "2025-11-14T16:11:07.629172+00:00",
+    "run_id": "local_run"
+  }
+}

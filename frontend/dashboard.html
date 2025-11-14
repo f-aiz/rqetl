@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>ETL Intake Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; }
+    .box { border:1px solid #ddd; padding:12px; margin-bottom:12px; border-radius:6px; }
+    .file-link { display:block; margin:6px 0; }
+    pre { white-space: pre-wrap; max-height:400px; overflow:auto; }
+  </style>
+</head>
+<body>
+  <h1>Retail ETL — Intake Dashboard</h1>
+
+  <div class="box">
+    <h3>Upload new Excel</h3>
+    <input type="file" id="fileinput" />
+    <button id="upload">Upload</button>
+    <div id="uploadResult"></div>
+  </div>
+
+  <div class="box">
+    <h3>Recent Schema Profiles</h3>
+    <div id="schemas">loading…</div>
+  </div>
+
+  <div class="box">
+    <h3>Profile Content</h3>
+    <pre id="profileContent">Select a profile to view</pre>
+  </div>
+
+<script>
+const apiBase = "http://127.0.0.1:8000";
+
+async function loadProfiles(){
+  const res = await fetch(apiBase + "/schemas/list");
+  const list = await res.json();
+  const node = document.getElementById("schemas");
+  node.innerHTML = "";
+  if (!list.length) { node.textContent = "No profiles yet."; return; }
+  list.forEach(it => {
+    const a = document.createElement("a");
+    a.href = "#";
+    a.textContent = it.name + " (modified: " + (it.modified || "") + ")";
+    a.className = "file-link";
+    a.onclick = async (e) => {
+      e.preventDefault();
+      const r = await fetch(apiBase + "/schemas/" + encodeURIComponent(it.name));
+      const txt = await r.text();
+      document.getElementById("profileContent").textContent = txt;
+    };
+    node.appendChild(a);
+  });
+}
+
+document.getElementById("upload").addEventListener("click", async () => {
+  const f = document.getElementById('fileinput').files[0];
+  if (!f) { alert('Select a .xlsx file first'); return; }
+  const form = new FormData();
+  form.append('file', f);
+  document.getElementById('uploadResult').textContent = 'Uploading...';
+  try {
+    const resp = await fetch(apiBase + '/upload', { method: 'POST', body: form });
+    const json = await resp.json();
+    document.getElementById('uploadResult').textContent = 'Upload complete. Summary saved: ' + (json.summary_json || "");
+    await loadProfiles();
+  } catch (err) {
+    document.getElementById('uploadResult').textContent = 'Error: ' + err;
+  }
+});
+
+loadProfiles();
+</script>
+</body>
+</html>

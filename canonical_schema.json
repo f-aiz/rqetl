@@ -1,0 +1,21 @@
+{
+  "description": "Canonical target schema for retail invoices / AR. Field order is not enforced but helpful.",
+  "version": "1.0",
+  "fields": [
+    { "name": "entry_date", "type": "date", "nullable": true, "description": "Date the entry was recorded (ISO date)" },
+    { "name": "invoice_date", "type": "date", "nullable": true },
+    { "name": "invoice_number", "type": "string", "nullable": false },
+    { "name": "customer_name", "type": "string", "nullable": true },
+    { "name": "invoice_amount", "type": "numeric", "nullable": true },
+    { "name": "balance_due", "type": "numeric", "nullable": true },
+    { "name": "due_date", "type": "date", "nullable": true },
+    { "name": "days_overdue", "type": "numeric", "nullable": true },
+    { "name": "payment_method_1", "type": "string", "nullable": true },
+    { "name": "payment_amount_1", "type": "numeric", "nullable": true },
+    { "name": "payment_date_1", "type": "date", "nullable": true },
+    { "name": "remarks", "type": "string", "nullable": true },
+    { "name": "source_file", "type": "string", "nullable": false, "description": "basename of original source file" },
+    { "name": "source_sheet", "type": "string", "nullable": true, "description": "sheet name" }
+  ],
+  "notes": "Add or remove fields as needed for your platform. Use this canonical schema when asking the LLM to map columns."
+}

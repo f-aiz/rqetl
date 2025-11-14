@@ -1,0 +1,60 @@
+{
+  "description": "Contract describing expected LLM output for schema mappings. The LLM should return a JSON object exactly matching this structure.",
+  "version": "1.0",
+  "required_top_level_keys": ["mappings", "metadata"],
+  "mappings_schema": {
+    "type": "array",
+    "items": {
+      "type": "object",
+      "required": ["source_file", "sheet", "source_col", "target_col"],
+      "properties": {
+        "source_file": { "type": "string", "description": "basename of the source file as appears in payload (e.g. salesAug.xlsx)" },
+        "sheet": { "type": "string", "description": "worksheet name" },
+        "source_col": { "type": "string", "description": "original column header name detected in profile" },
+        "target_col": { "type": "string", "description": "canonical column name to map to (must exist in canonical_schema.json)" },
+        "confidence": { "type": "number", "minimum": 0.0, "maximum": 1.0, "description": "LLM's confidence score" },
+        "transformation": { "type": "string", "description": "pipe-separated transform instructions (see README)", "example": "strip|cast:date|format:%Y-%m-%d" },
+        "notes": { "type": "string", "description": "optional free-text justification or observed issues" }
+      }
+    }
+  },
+  "metadata": {
+    "expected_transforms": [
+      "strip          -> trim whitespace",
+      "lower/upper    -> change case",
+      "cast:date      -> parse to date (ISO)",
+      "cast:float     -> numeric cast",
+      "scale:n        -> multiply numeric by n (e.g., scale:0.01)",
+      "replace:regex->repl -> regex replace",
+      "fillna:value   -> fill missing values",
+      "map:{json}     -> map values via JSON object (e.g. map:{\"Y\":\"Yes\",\"N\":\"No\"})"
+    ],
+    "transform_semantics": "Transforms in the transformation field are applied left-to-right. If a transform fails for a row, the row should be flagged and included in the dry-run diff.",
+    "dry_run_required": true,
+    "response_example": {
+      "mappings": [
+        {
+          "source_file": "salesAUG.xlsx",
+          "sheet": "AR",
+          "source_col": "Invoice Number",
+          "target_col": "invoice_number",
+          "confidence": 0.98,
+          "transformation": "strip"
+        },
+        {
+          "source_file": "salesAUG.xlsx",
+          "sheet": "AR",
+          "source_col": "Invoice Amount",
+          "target_col": "invoice_amount",
+          "confidence": 0.99,
+          "transformation": "replace:₹->|remove_commas|cast:float"
+        }
+      ],
+      "metadata": {
+        "generated_by": "llm-name-or-id",
+        "generated_at": "2025-11-14T12:00:00Z",
+        "payload_sha256": "<sha256-of-llm_payload.json>"
+      }
+    }
+  }
+}

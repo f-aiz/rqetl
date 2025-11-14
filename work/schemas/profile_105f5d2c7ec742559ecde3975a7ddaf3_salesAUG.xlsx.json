@@ -1,0 +1,124 @@
+{
+  "file_name": "105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx",
+  "path": "C:\\Users\\Admin\\Desktop\\retail-analytics-project\\source_data\\105f5d2c7ec742559ecde3975a7ddaf3_salesAUG.xlsx",
+  "sheet": "AR",
+  "header_row_zero_indexed": 7,
+  "row_count": 23,
+  "columns": {
+    "nan": {
+      "dtype": "float",
+      "null_count": 23
+    },
+    "Entry Date": {
+      "dtype": "string",
+      "null_count": 0
+    },
+    "Customer Name": {
+      "dtype": "string",
+      "null_count": 0
+    },
+    "Invoice Date": {
+      "dtype": "string",
+      "null_count": 0
+    },
+    "REMARKS": {
+      "dtype": "string",
+      "null_count": 0
+    },
+    "Invoice Number": {
+      "dtype": "string",
+      "null_count": 1
+    },
+    "Invoice Amount": {
+      "dtype": "string",
+      "null_count": 0
+    },
+    "Credit Terms": {
+      "dtype": "string",
+      "null_count": 23
+    },
+    "Due Date": {
+      "dtype": "string",
+      "null_count": 0
+    },
+    "Late Payment Fee": {
+      "dtype": "string",
+      "null_count": 23
+    },
+    "Balance Due": {
+      "dtype": "string",
+      "null_count": 0
+    },
+    "Days Overdue": {
+      "dtype": "string",
+      "null_count": 20
+    },
+    "Comment": {
+      "dtype": "string",
+      "null_count": 20
+    },
+    "Payment 1 Date": {
+      "dtype": "string",
+      "null_count": 1
+    },
+    "Payment 1 method": {
+      "dtype": "string",
+      "null_count": 1
+    },
+    "Payment 1 Amount": {
+      "dtype": "string",
+      "null_count": 1
+    },
+    "Payment 2 Date": {
+      "dtype": "string",
+      "null_count": 13
+    },
+    "Payment 2 method": {
+      "dtype": "string",
+      "null_count": 13
+    },
+    "Payment 2 Amount": {
+      "dtype": "string",
+      "null_count": 13
+    },
+    "Payment 3 Date": {
+      "dtype": "string",
+      "null_count": 20
+    },
+    "Payment 3 method": {
+      "dtype": "string",
+      "null_count": 20
+    },
+    "Payment 3 Amount": {
+      "dtype": "string",
+      "null_count": 20
+    },
+    "Payment 4 Date": {
+      "dtype": "string",
+      "null_count": 23
+    },
+    "Payment 4 method": {
+      "dtype": "string",
+      "null_count": 23
+    },
+    "Payment 4 Amount": {
+      "dtype": "string",
+      "null_count": 23
+    },
+    "Payment 5 Date": {
+      "dtype": "string",
+      "null_count": 23
+    },
+    "Payment 5 method": {
+      "dtype": "string",
+      "null_count": 23
+    },
+    "Payment 5 Amount": {
+      "dtype": "string",
+      "null_count": 23
+    }
+  },
+  "sample_rows": [
+    {
+      "nan": NaN,
+      "Entry Date": 
